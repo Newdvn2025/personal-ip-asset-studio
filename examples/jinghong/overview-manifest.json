@@ -1,0 +1,51 @@
+{
+  "title": "个人 IP 数字资产总览",
+  "name": "净弘AGI",
+  "positioning": "教你如何用好 AI，借助 AI 变现",
+  "bio": "10 年产品经理，现在用 AI 一个人开公司。分享从零用好 AI、把经验做成可复用的流程和 Skill，以及 AI 副业实践。工具和工作流都由本人先用过，需要时陪你跑完前几步。",
+  "personal_dna": "本人短黑发与自然发际线、偏长的脸型、饱满面颊、细银框眼镜，表情自然放松。",
+  "style_dna": "圆润哑光 3D，成年人的比例、柔光和少量圆角道具。深靛紫做主色，亮黄绿强调重点。视觉内容从亲测、讲解、交付的动作出发。",
+  "colors": [
+    {"name": "深靛紫", "hex": "#200363"},
+    {"name": "亮黄绿", "hex": "#CBFA01"},
+    {"name": "暖白", "hex": "#FEF6E2"},
+    {"name": "奶油白", "hex": "#FCEEDE"}
+  ],
+  "avatar": {
+    "title": "圆润 3D 头像",
+    "image": "assets/avatar.png",
+    "alt": "短发、戴细银框眼镜的净弘，穿炭灰上衣，轻微微笑",
+    "caption": "由本人辨识特征发展出的圆润 3D 形象。"
+  },
+  "native_panorama": {
+    "title": "数字资产全景海报",
+    "image": "assets/panorama.png",
+    "alt": "竖版品牌总览，展示定位、角色、两套DNA、配色、平台应用、信息图、模拟数据与资产目录",
+    "caption": "确认采用的 ImageGen 单张原生海报；海报内平台应用与图表为展示样稿，数据为模拟。"
+  },
+  "sections": [
+    {
+      "title": "角色与常用场景",
+      "description": "以一份角色身份延展工作姿态和不同用途。",
+      "cards": [
+        {"title": "四面转身参考", "image": "assets/turnaround.png", "alt": "角色正面、左侧、背面和右侧的完整全身", "status": "preview"},
+        {"title": "工具实测", "image": "assets/tool-test.png", "alt": "在电脑前操作测试", "status": "preview"},
+        {"title": "搭建 Skill", "image": "assets/build-process.png", "alt": "把流程步骤放入紫色工作装置", "status": "preview"},
+        {"title": "展示成果", "image": "assets/show-result.png", "alt": "向读者展示页面样稿", "status": "preview"},
+        {"title": "图表讲解动作", "image": "assets/presenter.png", "alt": "净弘站着伸手向一侧示意", "status": "preview"}
+      ]
+    },
+    {
+      "title": "主页与发布资产",
+      "description": "无字背景为独立资产；封面和卡片视觉见海报应用区。",
+      "cards": [
+        {
+          "title": "一人公司工作台",
+          "image": "assets/profile-banner.jpg",
+          "alt": "净弘在圆润工作台前把流程步骤变成内容成品",
+          "caption": "X 主页头图适配稿，1500 × 500。"
+        }
+      ]
+    }
+  ]
+}
